@@ -1,8 +1,5 @@
 @rootURL = http://localhost:5142
 
-GET {{rootURL}}/weatherforecast/
-Accept: application/json
-
 ###
 GET {{rootURL}}/api/books
 Accept: application/json
@@ -11,3 +8,15 @@ Accept: application/json
 
 GET {{rootURL}}/api/books/1
 Accept: application/json
+
+###
+
+POST {{rootURL}}/api/books
+Content-Type: application/json
+
+{
+    "ID": 5,
+    "Title": "New Book Title",
+    "Author": "New Author",
+    "yearPublished": 2024
+}
