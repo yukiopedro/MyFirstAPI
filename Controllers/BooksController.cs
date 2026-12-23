@@ -1,5 +1,6 @@
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
+using FirstAPI.Models;
 
 namespace FirstAPI.Controllers
 {
@@ -7,5 +8,44 @@ namespace FirstAPI.Controllers
     [ApiController]
     public class BooksController : ControllerBase
     {
+        //Foi feito dessa maneira pois essa lista será salva a cada modificação. Ao invés de criar uma nova lista toda vez que a API é chamada.
+        static private List<Book> books = new List<Book>
+        {
+            new Book
+            {
+                ID = 1,
+                Title = "Entendendo Algoritmos",
+                Author = "Aditya Y. Bhargava",
+                YearPublished = 2016
+            },
+            new Book
+            {
+                ID = 2,
+                Title = "A morte de Ivan Ilitch",
+                Author = "Liev Tolstói",
+                YearPublished = 1886
+            },
+            new Book
+            {
+                ID = 3,
+                Title = "Memórias póstumas de Brás Cubas",
+                Author = "Machado de Assis",
+                YearPublished = 1881
+            },
+            new Book
+            {
+                ID = 4,
+                Title = "Rashômon",
+                Author = "Akutagawa",
+                YearPublished = 1915
+            }
+        };
+
+        [HttpGet]
+        //A resposta também vai retornar o código (200, 404 etc...)
+        public ActionResult<List<Book>> GetBooks()
+        {
+            return Ok(books);
+        }
     }
 }
