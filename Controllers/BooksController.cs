@@ -68,5 +68,30 @@ namespace FirstAPI.Controllers
             books.Add(newBook);
             return CreatedAtAction(nameof(GetIdBook), new { ID = newBook.ID }, newBook);
         }
+
+        [HttpPut("{ID}")]
+        public IActionResult UpdateBook(int ID, Book UpdatedBook)
+        {
+            var book = books.FirstOrDefault(x => x.ID == ID);
+            if (book == null)
+                return NotFound();
+            
+            book.Title = UpdatedBook.Title; 
+            book.Author = UpdatedBook.Author;
+            book.YearPublished = UpdatedBook.YearPublished;
+
+            return NoContent();
+        }
+
+        [HttpDelete("{ID}")]
+        public IActionResult DeleteBook(int ID)
+        {
+            var book = books.FirstOrDefault(x => x.ID == ID);
+            if (book == null)
+                return NotFound();
+
+            books.Remove(book);
+            return NoContent();
+        }
     }
 }
