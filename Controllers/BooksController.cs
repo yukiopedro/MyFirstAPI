@@ -47,5 +47,16 @@ namespace FirstAPI.Controllers
         {
             return Ok(books);
         }
+        [HttpGet("{ID}")]
+        public ActionResult<Book> GetIdBook(int ID)
+        {
+            //Procura o livro na lista de livros
+            var book = books.FirstOrDefault(x => x.ID == ID);
+
+            if(book == null)
+                return NotFound();
+                
+            return Ok(book);
+        }
     }
 }

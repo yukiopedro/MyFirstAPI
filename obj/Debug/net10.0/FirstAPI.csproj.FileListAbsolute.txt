@@ -31,3 +31,4 @@
 /home/yukio/Projects/FirstAPI/obj/Debug/net10.0/FirstAPI.pdb
 /home/yukio/Projects/FirstAPI/obj/Debug/net10.0/FirstAPI.genruntimeconfig.cache
 /home/yukio/Projects/FirstAPI/obj/Debug/net10.0/ref/FirstAPI.dll
+/home/yukio/Projects/FirstAPI/obj/Debug/net10.0/FirstAPI.sourcelink.json
