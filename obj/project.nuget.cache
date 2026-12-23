@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Q9+glGZAOb4=",
+  "success": true,
+  "projectFilePath": "/home/yukio/Projects/FirstAPI/FirstAPI.csproj",
+  "expectedPackageFiles": [
+    "/home/yukio/.nuget/packages/microsoft.aspnetcore.openapi/10.0.16/microsoft.aspnetcore.openapi.10.0.16.nupkg.sha512",
+    "/home/yukio/.nuget/packages/microsoft.openapi/2.13.0/microsoft.openapi.2.13.0.nupkg.sha512"
+  ],
+  "logs": []
+}
